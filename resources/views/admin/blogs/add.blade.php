@@ -2,7 +2,7 @@
 
 @section('content')
     <div style="max-width: 700px; margin: 0 auto; margin-top: -50px; padding: 20px;">
-        <h2 style="margin-top: 0px">{{ isset($blog) ? 'Edit Blog' : 'Add New Blog' }}</h2>
+        <h2 style="margin-top: 0px; color: black; text-align: center; font-weight: 1000">{{ isset($blog) ? 'Edit Blog' : 'Add New Blog' }}</h2>
 
         <form action="{{ isset($blog) ? route('admin.blogs.update', $blog->id) : route('admin.blogs.store') }}" method="POST" enctype="multipart/form-data">
             @csrf

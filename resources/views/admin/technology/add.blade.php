@@ -10,7 +10,7 @@
                 @if(isset($technology)) @method('PUT') @endif
 
                 <div style="margin: 10px 0;">
-                    <label>Customer Name:</label>
+                    <label>Name:</label>
                     <input type="text" name="name" value="{{ old('name', $technology->name ?? '') }}" required style="width: 100%;padding: 10px 0">
                 </div>
 
